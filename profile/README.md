@@ -14,5 +14,8 @@ memory and MCP tools on one platform.
 | [mcp-bash](https://github.com/assistant-core/mcp-bash) | Let your assistant run bash commands on your machine through a local connector |
 | [xiaozhi-esp32](https://github.com/assistant-core/xiaozhi-esp32) | Firmware for Assistant Core ESP32 speakers: a fork of [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) with our boards and Vietnamese defaults |
 | [esp-wifi-connect](https://github.com/assistant-core/esp-wifi-connect) | The speakers' Wi-Fi setup portal: a fork of [78/esp-wifi-connect](https://github.com/78/esp-wifi-connect) in Assistant Core's look |
+| [watch](https://github.com/assistant-core/watch) | Voice assistant apps for HarmonyOS and Wear OS smartwatches |
+| [character-web](https://github.com/assistant-core/character-web) | Mochi, a voice-first 3D character for the web on the [Voice API](https://docs.assistantcore.com/en/developers/voice-api), with a small session broker |
+| [character-ios](https://github.com/assistant-core/character-ios) | Mochi for iOS: a native SwiftUI and Metal port of the same character |
 
 Security issues: see [SECURITY.md](https://github.com/assistant-core/.github/blob/main/SECURITY.md).
