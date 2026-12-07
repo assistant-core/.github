@@ -17,5 +17,6 @@ memory and MCP tools on one platform.
 | [watch](https://github.com/assistant-core/watch) | Voice assistant apps for HarmonyOS and Wear OS smartwatches |
 | [character-web](https://github.com/assistant-core/character-web) | Mochi, a voice-first 3D character for the web on the [Voice API](https://docs.assistantcore.com/en/developers/voice-api), with a small session broker |
 | [character-ios](https://github.com/assistant-core/character-ios) | Mochi for iOS: a native SwiftUI and Metal port of the same character |
+| [awesome-voice-agents](https://github.com/assistant-core/awesome-voice-agents) | A curated list of open-source frameworks, models and tools for building voice agents, with Vietnamese speech, speaker recognition and ESP32 devices |
 
 Security issues: see [SECURITY.md](https://github.com/assistant-core/.github/blob/main/SECURITY.md).
